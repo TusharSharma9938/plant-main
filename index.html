@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenLeaf Nursery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-box">
+      <a href="#home" class="logo">&#127807; GreenLeaf Nursery</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#plants">Plants</a>
+        <a href="#contact">Contact</a>
+        <a href="#cart-box" class="cart-badge">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="section">
+      <div class="container two-col">
+        <div>
+          <h1>Bring Nature Into Your Home</h1>
+          <p>
+            Welcome to GreenLeaf Nursery. We grow fresh, healthy indoor plants that brighten up
+            bedrooms, study tables, and living spaces with simple care.
+          </p>
+          <a href="#plants" class="btn">Explore Plants</a>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1617209299414-dbf3acba816a?auto=format&fit=crop&w=1000&q=80"
+          alt="Indoor potted plants in a bright room"
+          class="section-img"
+        />
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section light-bg">
+      <div class="container two-col">
+        <img
+          src="https://images.unsplash.com/photo-1641816482139-c04a5fe29b90?auto=format&fit=crop&w=1000&q=80"
+          alt="GreenLeaf Nursery greenhouse filled with plants"
+          class="section-img"
+        />
+        <div>
+          <h2>About GreenLeaf Nursery</h2>
+          <p>
+            GreenLeaf Nursery is a local plant shop dedicated to providing healthy, affordable
+            indoor plants along with honest care tips for beginners and plant lovers.
+          </p>
+          <p>
+            Plants are important because they refresh indoor spaces, calm the mind, reduce daily
+            stress, and keep our surroundings naturally green and welcoming.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Plants Section -->
+    <section id="plants" class="section">
+      <div class="container">
+        <h2 class="section-title">Our Plants</h2>
+        <div class="plant-grid">
+          <article class="plant-card">
+            <img src="https://images.unsplash.com/photo-1613737693063-a3c03b374aaf?auto=format&fit=crop&w=700&q=80" alt="Money Plant" />
+            <h3>Money Plant</h3>
+            <p>Easy-to-grow trailing green plant suited for shelves and indoor corners.</p>
+            <p class="price">&#8377;249</p>
+            <button type="button" class="btn add-btn" data-name="Money Plant" data-price="249">Add to Cart</button>
+          </article>
+
+          <article class="plant-card">
+            <img src="https://images.unsplash.com/photo-1599719840151-53fc447e7143?auto=format&fit=crop&w=700&q=80" alt="Snake Plant" />
+            <h3>Snake Plant</h3>
+            <p>Hardy upright leaves that need very little water and tolerate low light.</p>
+            <p class="price">&#8377;349</p>
+            <button type="button" class="btn add-btn" data-name="Snake Plant" data-price="349">Add to Cart</button>
+          </article>
+
+          <article class="plant-card">
+            <img src="https://images.unsplash.com/photo-1570295835271-04c05b4ed943?auto=format&fit=crop&w=700&q=80" alt="Aloe Vera" />
+            <h3>Aloe Vera</h3>
+            <p>Popular sunny-window succulent well known for its soothing natural gel.</p>
+            <p class="price">&#8377;229</p>
+            <button type="button" class="btn add-btn" data-name="Aloe Vera" data-price="229">Add to Cart</button>
+          </article>
+
+          <article class="plant-card">
+            <img src="https://images.unsplash.com/photo-1527195694714-9b939fac3432?auto=format&fit=crop&w=700&q=80" alt="Peace Lily" />
+            <h3>Peace Lily</h3>
+            <p>Glossy dark green foliage with graceful white blooms for indirect light.</p>
+            <p class="price">&#8377;449</p>
+            <button type="button" class="btn add-btn" data-name="Peace Lily" data-price="449">Add to Cart</button>
+          </article>
+        </div>
+
+        <!-- Simple Shopping Cart Summary -->
+        <div id="cart-box" class="cart-box">
+          <h3>Shopping Cart Summary</h3>
+          <p id="cart-items">No plants added yet.</p>
+          <p class="cart-total">Total Items: <strong id="cart-items-count">0</strong> | Total Price: <strong id="cart-total">&#8377;0</strong></p>
+          <button type="button" class="btn btn-clear" id="clear-cart">Clear Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="services" class="section light-bg">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="service-grid">
+          <div class="service-card">
+            <h3>Plant Delivery</h3>
+            <p>Safe and careful doorstep delivery so your potted plants reach home fresh.</p>
+          </div>
+          <div class="service-card">
+            <h3>Gardening Advice</h3>
+            <p>Practical suggestions on choosing the right pots, soil, and sunlight spots.</p>
+          </div>
+          <div class="service-card">
+            <h3>Plant Care Guidance</h3>
+            <p>Simple watering schedules and seasonal tips to keep your plants healthy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <h2 class="section-title">Contact Us</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+          <p id="form-msg" class="form-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-box">
+      <p><strong>GreenLeaf Nursery</strong></p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#plants">Plants</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>&copy; 2026 GreenLeaf Nursery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
