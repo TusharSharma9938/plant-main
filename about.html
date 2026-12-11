@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — GreenLeaf Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-box">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        GreenLeaf Nursery
+      </a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="plants.html">Plants</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-badge">
+          Cart <span class="cart-count-pill" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container hero-stagger">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>About Us</span>
+        </nav>
+        <h1>Rooted in Honest Botanical Care</h1>
+        <p>
+          GreenLeaf Nursery is a local plant studio dedicated to raising resilient, affordable
+          indoor plants and empowering every home with simple, joyful care habits.
+        </p>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="section">
+      <div class="container two-col">
+        <div class="section-img-wrap" data-reveal="fade-left">
+          <img
+            src="https://images.unsplash.com/photo-1641816482139-c04a5fe29b90?auto=format&fit=crop&w=1000&q=80"
+            alt="GreenLeaf Nursery greenhouse interior"
+            class="section-img"
+          />
+        </div>
+        <div data-reveal="fade-right">
+          <span class="eyebrow">Our Greenhouse</span>
+          <h2>Why We Started GreenLeaf Nursery</h2>
+          <p>
+            Many store-bought houseplants struggle indoors because they are rushed straight out of
+            industrial shade nets. At GreenLeaf Nursery, we take the slower, healthier path: every
+            seedling is grown in airy coco-peat blends and gradually acclimated to real apartment light.
+          </p>
+          <p>
+            Plants refresh indoor spaces, soften hard architectural corners, calm busy minds, and
+            encourage gentle daily mindfulness. Our mission is to make sure your first plant thrives
+            just as effortlessly as your tenth.
+          </p>
+          <div class="btn-group">
+            <a href="plants.html" class="btn">Explore Our Plants</a>
+            <a href="services.html" class="btn btn-soft">View Care Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Indoor Plants Matter -->
+    <section class="section light-bg">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="eyebrow">Everyday Benefits</span>
+          <h2 class="section-title">Why Indoor Greenery Matters</h2>
+          <p class="section-subtitle">
+            Even two or three small potted plants transform how a room feels and functions.
+          </p>
+        </div>
+
+        <div class="card-grid-4">
+          <article class="info-card" data-reveal="fade-up" data-delay="1">
+            <div class="card-icon" aria-hidden="true">&#127811;</div>
+            <h3>Fresher Spaces</h3>
+            <p>Living leaves naturally add gentle humidity and brighten stagnant corners in bedrooms and studies.</p>
+          </article>
+          <article class="info-card" data-reveal="fade-up" data-delay="2">
+            <div class="card-icon" aria-hidden="true">&#129504;</div>
+            <h3>Calmer Focus</h3>
+            <p>Keeping greenery near work desks helps reduce visual fatigue and creates a grounded atmosphere.</p>
+          </article>
+          <article class="info-card" data-reveal="fade-up" data-delay="3">
+            <div class="card-icon" aria-hidden="true">&#127969;</div>
+            <h3>Natural Decor</h3>
+            <p>Sculptural foliage and warm ceramic pots elevate shelves without clutter or synthetic materials.</p>
+          </article>
+          <article class="info-card" data-reveal="fade-up" data-delay="4">
+            <div class="card-icon" aria-hidden="true">&#127793;</div>
+            <h3>Mindful Routine</h3>
+            <p>Checking soil moisture once a week builds a peaceful pause into busy weekday schedules.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Growing Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="eyebrow">Greenhouse to Living Room</span>
+          <h2 class="section-title">How We Nurture Every Plant</h2>
+          <p class="section-subtitle">
+            Each pot passes through four careful stages before leaving our nursery benches.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step" data-reveal="fade-up" data-delay="1">
+            <span class="step-num">01</span>
+            <h3>Healthy Cuttings</h3>
+            <p style="color: var(--text-muted); font-size: 15px;">
+              We propagate from strong mother plants with vigorous, disease-free root systems.
+            </p>
+          </article>
+          <article class="process-step" data-reveal="fade-up" data-delay="2">
+            <span class="step-num">02</span>
+            <h3>Breathable Soil</h3>
+            <p style="color: var(--text-muted); font-size: 15px;">
+              Potted in custom organic mixes with vermicompost, perlite, and coco-peat for zero root rot.
+            </p>
+          </article>
+          <article class="process-step" data-reveal="fade-up" data-delay="3">
+            <span class="step-num">03</span>
+            <h3>Home Acclimation</h3>
+            <p style="color: var(--text-muted); font-size: 15px;">
+              Gradually transitioned to indoor filtered light so leaves don't shock when they reach your room.
+            </p>
+          </article>
+          <article class="process-step" data-reveal="fade-up" data-delay="4">
+            <span class="step-num">04</span>
+            <h3>Care Card &amp; Dispatch</h3>
+            <p style="color: var(--text-muted); font-size: 15px;">
+              Inspected leaf-by-leaf, paired with a species care card, and packed upright for safe travel.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nursery Values / CTA -->
+    <section class="section light-bg">
+      <div class="container">
+        <div class="cart-box" data-reveal="zoom">
+          <div>
+            <h3>Want Help Picking Your First Plant?</h3>
+            <p style="color: var(--text-muted); max-width: 620px;">
+              Tell us about your window direction or room lighting and our greenhouse team will
+              recommend easy-care varieties tailored to your space.
+            </p>
+          </div>
+          <div class="btn-group">
+            <a href="contact.html" class="btn">Ask Our Team</a>
+            <a href="plants.html" class="btn btn-outline">Browse Catalog</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>GreenLeaf Nursery</h4>
+          <p>
+            Cultivating healthy indoor plants, breathable organic potting mixes, and beginner-friendly
+            botanical advice since 2020.
+          </p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="plants.html">Our Plants</a>
+          <a href="services.html">Services &amp; Care</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Customer Care</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="services.html#care-guide">Watering Guide</a>
+          <a href="services.html#faq">Plant FAQs</a>
+        </div>
+        <div>
+          <h4>Visit Greenhouse</h4>
+          <p>42 Botanical Lane, Green Park</p>
+          <p style="margin-top: 6px;">Open Daily: 9:00 AM – 7:00 PM</p>
+          <p style="margin-top: 6px;">hello@greenleafnursery.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GreenLeaf Nursery. All rights reserved.</span>
+        <span>Grown with care for indoor spaces.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
