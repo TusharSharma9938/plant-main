@@ -3,231 +3,128 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us — GreenLeaf Nursery</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="style.css" />
+  <title>About Us — GREEN HAVEN</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="announcement-bar">Bring Nature Closer to Life &bull; Grown Slow in Organic Soil</div>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="container nav-box">
-      <a href="index.html" class="logo">
-        <span class="logo-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
-            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-          </svg>
-        </span>
-        GreenLeaf Nursery
-      </a>
-      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
-      <nav class="nav-links" id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active">About</a>
-        <a href="plants.html">Plants</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-        <a href="cart.html" class="cart-badge">
-          Cart <span class="cart-count-pill" id="cart-count">0</span>
-        </a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><svg class="brand-mark" viewBox="0 0 32 32" fill="none"><path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2"/><path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="brand-wordmark"><strong>GREEN HAVEN</strong><span>The Living Botanical</span></span></a>
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown"><a href="shop.html" class="nav-link">Shop &#9662;</a><div class="dropdown-menu"><a href="shop.html">All 24 Plants</a><a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a><a href="shop.html?category=Succulents">Succulents</a><a href="shop.html?category=Rare%20Plants">Rare Specimens</a></div></li>
+          <li class="nav-item"><a href="indoor.html" class="nav-link">Indoor</a></li>
+          <li class="nav-item"><a href="outdoor.html" class="nav-link">Outdoor</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
       </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9-9.5C1.5 7.8 4.4 4.5 7.8 4.5c2 0 3.5 1 4.2 2.2.7-1.2 2.2-2.2 4.2-2.2 3.4 0 6.3 3.3 4.8 7-2 5-9 9.5-9 9.5Z"/></svg><span class="icon-badge js-wishlist-count">0</span></a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Bag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="icon-badge js-cart-count">0</span></a>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Page Banner -->
     <section class="page-banner">
-      <div class="container hero-stagger">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span>About Us</span>
-        </nav>
-        <h1>Rooted in Honest Botanical Care</h1>
-        <p>
-          GreenLeaf Nursery is a local plant studio dedicated to raising resilient, affordable
-          indoor plants and empowering every home with simple, joyful care habits.
-        </p>
+      <div class="container">
+        <span class="eyebrow">Our Story</span>
+        <h1>A Sanctuary Built From Soil &amp; Patience</h1>
+        <p>GREEN HAVEN began with a quiet belief: living spaces feel fuller, calmer, and kinder when nature shares the room.</p>
       </div>
     </section>
 
-    <!-- Our Story Section -->
     <section class="section">
-      <div class="container two-col">
-        <div class="section-img-wrap" data-reveal="fade-left">
-          <img
-            src="https://images.unsplash.com/photo-1641816482139-c04a5fe29b90?auto=format&fit=crop&w=1000&q=80"
-            alt="GreenLeaf Nursery greenhouse interior"
-            class="section-img"
-          />
+      <div class="container split-grid">
+        <div class="split-media" data-reveal>
+          <img src="https://images.unsplash.com/photo-1641816482139-c04a5fe29b90?auto=format&fit=crop&w=1000&q=80" alt="GREEN HAVEN botanical greenhouse" loading="lazy" />
         </div>
-        <div data-reveal="fade-right">
-          <span class="eyebrow">Our Greenhouse</span>
-          <h2>Why We Started GreenLeaf Nursery</h2>
-          <p>
-            Many store-bought houseplants struggle indoors because they are rushed straight out of
-            industrial shade nets. At GreenLeaf Nursery, we take the slower, healthier path: every
-            seedling is grown in airy coco-peat blends and gradually acclimated to real apartment light.
+        <div data-reveal>
+          <span class="eyebrow">Philosophy &amp; Love for Nature</span>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:1rem;">Grown Slowly, Never Rushed</h2>
+          <p style="color:var(--text-muted);margin-bottom:1rem;">
+            Modern cities move quickly, yet roots require unhurried time. In our Bengaluru glasshouse, every cutting and sapling spends weeks establishing strong feeder roots in living compost before meeting its new home.
           </p>
-          <p>
-            Plants refresh indoor spaces, soften hard architectural corners, calm busy minds, and
-            encourage gentle daily mindfulness. Our mission is to make sure your first plant thrives
-            just as effortlessly as your tenth.
+          <p style="color:var(--text-muted);">
+            Our mission is simple: bridge the distance between urban rooms and quiet woodland calm by pairing resilient botanicals with transparent care knowledge.
           </p>
-          <div class="btn-group">
-            <a href="plants.html" class="btn">Explore Our Plants</a>
-            <a href="services.html" class="btn btn-soft">View Care Guide</a>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Why Indoor Plants Matter -->
-    <section class="section light-bg">
+    <section class="section section-tint">
       <div class="container">
-        <div class="section-header" data-reveal="fade-up">
-          <span class="eyebrow">Everyday Benefits</span>
-          <h2 class="section-title">Why Indoor Greenery Matters</h2>
-          <p class="section-subtitle">
-            Even two or three small potted plants transform how a room feels and functions.
-          </p>
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow">Sustainability &amp; Quality</span>
+          <h2>Our Commitments to the Earth</h2>
         </div>
-
-        <div class="card-grid-4">
-          <article class="info-card" data-reveal="fade-up" data-delay="1">
-            <div class="card-icon" aria-hidden="true">&#127811;</div>
-            <h3>Fresher Spaces</h3>
-            <p>Living leaves naturally add gentle humidity and brighten stagnant corners in bedrooms and studies.</p>
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <h3>Peat-Free Soil</h3>
+            <p>We blend renewable coconut coir, pine bark, and local vermicompost to protect natural wetland peat bogs.</p>
           </article>
-          <article class="info-card" data-reveal="fade-up" data-delay="2">
-            <div class="card-icon" aria-hidden="true">&#129504;</div>
-            <h3>Calmer Focus</h3>
-            <p>Keeping greenery near work desks helps reduce visual fatigue and creates a grounded atmosphere.</p>
+          <article class="value-card" data-reveal>
+            <h3>Rainwater Harvesting</h3>
+            <p>Our greenhouse benches are hydrated using filtered rooftop rainwater stored across seasonal monsoons.</p>
           </article>
-          <article class="info-card" data-reveal="fade-up" data-delay="3">
-            <div class="card-icon" aria-hidden="true">&#127969;</div>
-            <h3>Natural Decor</h3>
-            <p>Sculptural foliage and warm ceramic pots elevate shelves without clutter or synthetic materials.</p>
+          <article class="value-card" data-reveal>
+            <h3>Plastic-Free Transit</h3>
+            <p>Recycled honeycomb paper and breathable kraft wraps keep leaves sheltered without single-use foam.</p>
           </article>
-          <article class="info-card" data-reveal="fade-up" data-delay="4">
-            <div class="card-icon" aria-hidden="true">&#127793;</div>
-            <h3>Mindful Routine</h3>
-            <p>Checking soil moisture once a week builds a peaceful pause into busy weekday schedules.</p>
+          <article class="value-card" data-reveal>
+            <h3>Root-First Inspection</h3>
+            <p>Every plant undergoes a 7-point foliage, moisture, and pest inspection prior to doorstep dispatch.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4-Step Growing Process -->
     <section class="section">
-      <div class="container">
-        <div class="section-header" data-reveal="fade-up">
-          <span class="eyebrow">Greenhouse to Living Room</span>
-          <h2 class="section-title">How We Nurture Every Plant</h2>
-          <p class="section-subtitle">
-            Each pot passes through four careful stages before leaving our nursery benches.
+      <div class="container split-grid">
+        <div data-reveal>
+          <span class="eyebrow">Visit the Conservatory</span>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:1rem;">Walk Among the Benches</h2>
+          <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+            Drop by our sunlit Indiranagar conservatory to smell fresh English lavender, compare terracotta glazes, or bring photos of your apartment corners for personalized recommendations.
           </p>
+          <a href="contact.html" class="btn btn-primary">Plan a Visit</a>
         </div>
-
-        <div class="process-grid">
-          <article class="process-step" data-reveal="fade-up" data-delay="1">
-            <span class="step-num">01</span>
-            <h3>Healthy Cuttings</h3>
-            <p style="color: var(--text-muted); font-size: 15px;">
-              We propagate from strong mother plants with vigorous, disease-free root systems.
-            </p>
-          </article>
-          <article class="process-step" data-reveal="fade-up" data-delay="2">
-            <span class="step-num">02</span>
-            <h3>Breathable Soil</h3>
-            <p style="color: var(--text-muted); font-size: 15px;">
-              Potted in custom organic mixes with vermicompost, perlite, and coco-peat for zero root rot.
-            </p>
-          </article>
-          <article class="process-step" data-reveal="fade-up" data-delay="3">
-            <span class="step-num">03</span>
-            <h3>Home Acclimation</h3>
-            <p style="color: var(--text-muted); font-size: 15px;">
-              Gradually transitioned to indoor filtered light so leaves don't shock when they reach your room.
-            </p>
-          </article>
-          <article class="process-step" data-reveal="fade-up" data-delay="4">
-            <span class="step-num">04</span>
-            <h3>Care Card &amp; Dispatch</h3>
-            <p style="color: var(--text-muted); font-size: 15px;">
-              Inspected leaf-by-leaf, paired with a species care card, and packed upright for safe travel.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Nursery Values / CTA -->
-    <section class="section light-bg">
-      <div class="container">
-        <div class="cart-box" data-reveal="zoom">
-          <div>
-            <h3>Want Help Picking Your First Plant?</h3>
-            <p style="color: var(--text-muted); max-width: 620px;">
-              Tell us about your window direction or room lighting and our greenhouse team will
-              recommend easy-care varieties tailored to your space.
-            </p>
-          </div>
-          <div class="btn-group">
-            <a href="contact.html" class="btn">Ask Our Team</a>
-            <a href="plants.html" class="btn btn-outline">Browse Catalog</a>
-          </div>
+        <div class="split-media" data-reveal>
+          <img src="https://images.unsplash.com/photo-1775681150283-04970adf1b98?auto=format&fit=crop&w=1000&q=80" alt="Rows of healthy potted plants inside Green Haven" loading="lazy" />
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>GreenLeaf Nursery</h4>
-          <p>
-            Cultivating healthy indoor plants, breathable organic potting mixes, and beginner-friendly
-            botanical advice since 2020.
-          </p>
-        </div>
-        <div class="footer-links-col">
-          <h4>Pages</h4>
-          <a href="index.html">Home</a>
-          <a href="about.html">About Us</a>
-          <a href="plants.html">Our Plants</a>
-          <a href="services.html">Services &amp; Care</a>
-        </div>
-        <div class="footer-links-col">
-          <h4>Customer Care</h4>
-          <a href="cart.html">Shopping Cart</a>
-          <a href="contact.html">Contact Us</a>
-          <a href="services.html#care-guide">Watering Guide</a>
-          <a href="services.html#faq">Plant FAQs</a>
-        </div>
-        <div>
-          <h4>Visit Greenhouse</h4>
-          <p>42 Botanical Lane, Green Park</p>
-          <p style="margin-top: 6px;">Open Daily: 9:00 AM – 7:00 PM</p>
-          <p style="margin-top: 6px;">hello@greenleafnursery.example</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 GreenLeaf Nursery. All rights reserved.</span>
-        <span>Grown with care for indoor spaces.</span>
-      </div>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col"><a href="index.html" class="brand-logo" style="margin-bottom:0.85rem;"><svg class="brand-mark" viewBox="0 0 32 32" fill="none"><path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2"/><path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="brand-wordmark"><strong>GREEN HAVEN</strong><span>Bring Nature Closer to Life</span></span></a><p>Slow-grown botanicals cultivated with respect for living soil.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="indoor.html">Indoor</a></li><li><a href="outdoor.html">Outdoor</a></li></ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul><li><a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a></li><li><a href="shop.html?category=Rare%20Plants">Rare Specimens</a></li><li><a href="plant-care.html">Care Studio</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">Shopping Bag</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Journal</h4><form class="footer-newsletter js-newsletter-form"><input type="email" placeholder="Your email" required /><button type="submit" class="btn btn-primary btn-sm">Join</button></form><p class="js-newsletter-msg" style="font-size:0.78rem;margin-top:0.4rem;"></p></div>
     </div>
+    <div class="container footer-bottom"><p>&copy; 2026 GREEN HAVEN.</p><p>Bring Nature Closer to Life.</p></div>
   </footer>
 
-  <script src="script.js"></script>
+  <div class="search-overlay" id="search-overlay" hidden><div class="search-panel"><div class="search-input-row"><input type="search" id="global-search-input" placeholder="Search plants..." /><button type="button" class="btn btn-soft btn-sm" id="search-close-btn">Close</button></div><div class="search-results" id="global-search-results"></div></div></div>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
