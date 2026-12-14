@@ -1,0 +1,279 @@
+/* ==========================================================================
+   GREEN HAVEN — Botanical Animations, Falling Leaves & Custom Cursor
+   ========================================================================== */
+
+/* ---------- Botanical Loading Screen ---------- */
+.gh-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  transition: opacity 0.65s ease, visibility 0.65s ease;
+}
+
+.gh-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gh-loader-stem {
+  width: 56px;
+  height: 56px;
+  animation: ghLeafGrow 1.2s ease forwards;
+}
+
+.gh-loader-title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  letter-spacing: 0.16em;
+  color: var(--forest);
+}
+
+.gh-loader-sub {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+@keyframes ghLeafGrow {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-18deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* ---------- Falling Leaves Page Transition Overlay ---------- */
+.gh-transition-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 1900;
+  pointer-events: none;
+  background-color: rgba(247, 249, 245, 0);
+  transition: background-color 0.55s ease;
+  overflow: hidden;
+}
+
+.gh-transition-curtain.is-active {
+  background-color: rgba(247, 249, 245, 0.92);
+}
+
+.gh-falling-leaf {
+  position: fixed;
+  top: -80px;
+  pointer-events: none;
+  z-index: 1910;
+  will-change: transform, opacity;
+  animation-name: ghLeafFall;
+  animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+  animation-fill-mode: forwards;
+}
+
+@keyframes ghLeafFall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -40px, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 0.95;
+  }
+  45% {
+    transform: translate3d(var(--sway-x, 38px), 45vh, 0) rotate(var(--rot-mid, 140deg));
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--sway-x, 38px) * -0.6), 108vh, 0) rotate(var(--rot-end, 310deg));
+  }
+}
+
+/* ---------- Subtle Ambient Garden Leaves ---------- */
+.gh-ambient-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.gh-ambient-leaf {
+  position: absolute;
+  top: -60px;
+  opacity: 0;
+  animation: ghAmbientDrift var(--ambient-dur, 18s) linear forwards;
+}
+
+@keyframes ghAmbientDrift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -30px, 0) rotate(0deg);
+  }
+  15% {
+    opacity: 0.32;
+  }
+  50% {
+    transform: translate3d(40px, 50vh, 0) rotate(120deg);
+  }
+  85% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-25px, 108vh, 0) rotate(240deg);
+  }
+}
+
+/* ---------- Scroll Reveal Animations ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Custom Miniature Plant Cutter Cursor ---------- */
+body.gh-custom-cursor,
+body.gh-custom-cursor a,
+body.gh-custom-cursor button,
+body.gh-custom-cursor input,
+body.gh-custom-cursor select,
+body.gh-custom-cursor textarea,
+body.gh-custom-cursor .product-card {
+  cursor: none !important;
+}
+
+.gh-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2500;
+  pointer-events: none;
+  width: 34px;
+  height: 34px;
+  margin-left: -6px;
+  margin-top: -6px;
+  transform-origin: center center;
+  transition: transform 0.14s ease, opacity 0.2s ease;
+  opacity: 0;
+}
+
+.gh-cursor.is-visible {
+  opacity: 1;
+}
+
+.gh-cursor svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 2px 5px rgba(36, 76, 53, 0.18));
+}
+
+.gh-cursor .shear-blade-left,
+.gh-cursor .shear-blade-right {
+  transform-origin: 20px 20px;
+  transition: transform 0.12s ease;
+}
+
+.gh-cursor.is-snipping .shear-blade-left {
+  transform: rotate(16deg);
+}
+
+.gh-cursor.is-snipping .shear-blade-right {
+  transform: rotate(-16deg);
+}
+
+.gh-cursor.is-hovering {
+  transform: scale(1.16);
+}
+
+.gh-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(36, 76, 53, 0.28);
+  pointer-events: none;
+  z-index: 2499;
+  opacity: 0;
+  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.gh-cursor-ring.is-visible {
+  opacity: 1;
+}
+
+.gh-cursor-ring.is-hovering {
+  width: 52px;
+  height: 52px;
+  margin-left: -26px;
+  margin-top: -26px;
+  border-color: rgba(36, 76, 53, 0.55);
+  background-color: rgba(165, 185, 155, 0.1);
+}
+
+.gh-click-leaf {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2498;
+  width: 14px;
+  height: 14px;
+  animation: ghParticlePop 0.65s ease-out forwards;
+}
+
+@keyframes ghParticlePop {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0.7) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx, 18px), var(--ty, -22px)) scale(1.1) rotate(var(--tr, 120deg));
+  }
+}
+
+/* ---------- Reduced Motion Accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .gh-ambient-layer,
+  .gh-falling-leaf,
+  .gh-click-leaf {
+    display: none !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .gh-loader {
+    display: none !important;
+  }
+}

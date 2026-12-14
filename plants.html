@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Plants — GreenLeaf Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-box">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        GreenLeaf Nursery
+      </a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="plants.html" class="active">Plants</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-badge">
+          Cart <span class="cart-count-pill" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container hero-stagger">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Our Plants</span>
+        </nav>
+        <h1>Explore Our Indoor Plant Collection</h1>
+        <p>
+          Filter by light needs, air-purifying favorites, or low-maintenance succulents. Click
+          "Care Info" on any plant for quick soil, sunlight, and watering notes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Plant Catalog Section -->
+    <section class="section">
+      <div class="container">
+        <!-- Filter & Search Bar -->
+        <div class="catalog-controls" data-reveal="fade-up">
+          <div class="filter-pills" role="group" aria-label="Filter plants by category">
+            <button type="button" class="filter-pill active" data-filter="all">All Plants</button>
+            <button type="button" class="filter-pill" data-filter="low-light">Low Light</button>
+            <button type="button" class="filter-pill" data-filter="air-purifying">Air Purifying</button>
+            <button type="button" class="filter-pill" data-filter="succulents">Succulents</button>
+            <button type="button" class="filter-pill" data-filter="flowering">Flowering</button>
+          </div>
+          <div class="catalog-tools">
+            <input
+              type="search"
+              id="plant-search"
+              class="search-input"
+              placeholder="Search plants..."
+              aria-label="Search plants"
+            />
+            <select id="plant-sort" class="sort-select" aria-label="Sort plants">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Catalog Grid -->
+        <div class="plant-grid" id="catalog-grid">
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Money Plant"
+            data-price="249"
+            data-category="low-light air-purifying"
+            data-light="Bright to low indirect light"
+            data-water="Once every 6–7 days"
+            data-soil="Coco-peat + compost mix"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Beginner Pick</span>
+              <img
+                src="https://images.unsplash.com/photo-1613737693063-a3c03b374aaf?auto=format&fit=crop&w=700&q=80"
+                alt="Money Plant"
+              />
+            </div>
+            <h3>Money Plant</h3>
+            <p class="plant-desc">Easy-to-grow trailing green plant suited for shelves and indoor corners.</p>
+            <div class="care-chips">
+              <span class="care-chip">Low Light</span>
+              <span class="care-chip">Trailing</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;249</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Money Plant"
+                data-price="249"
+                data-img="https://images.unsplash.com/photo-1613737693063-a3c03b374aaf?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Snake Plant"
+            data-price="349"
+            data-category="low-light air-purifying"
+            data-light="Low to bright indirect light"
+            data-water="Once every 12–14 days"
+            data-soil="Sandy succulent mix"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Low Light</span>
+              <img
+                src="https://images.unsplash.com/photo-1599719840151-53fc447e7143?auto=format&fit=crop&w=700&q=80"
+                alt="Snake Plant"
+              />
+            </div>
+            <h3>Snake Plant</h3>
+            <p class="plant-desc">Hardy upright leaves that need very little water and tolerate low light.</p>
+            <div class="care-chips">
+              <span class="care-chip">Air Purifying</span>
+              <span class="care-chip">Hardy</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;349</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Snake Plant"
+                data-price="349"
+                data-img="https://images.unsplash.com/photo-1599719840151-53fc447e7143?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Aloe Vera"
+            data-price="229"
+            data-category="succulents air-purifying"
+            data-light="Bright sunny windowsill"
+            data-water="Every 10–14 days"
+            data-soil="Fast-draining cactus soil"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Succulent</span>
+              <img
+                src="https://images.unsplash.com/photo-1570295835271-04c05b4ed943?auto=format&fit=crop&w=700&q=80"
+                alt="Aloe Vera"
+              />
+            </div>
+            <h3>Aloe Vera</h3>
+            <p class="plant-desc">Popular sunny-window succulent well known for its soothing natural gel.</p>
+            <div class="care-chips">
+              <span class="care-chip">Sunny Sill</span>
+              <span class="care-chip">Low Water</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;229</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Aloe Vera"
+                data-price="229"
+                data-img="https://images.unsplash.com/photo-1570295835271-04c05b4ed943?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Peace Lily"
+            data-price="449"
+            data-category="flowering low-light air-purifying"
+            data-light="Medium to low indirect light"
+            data-water="Every 4–5 days (keep moist)"
+            data-soil="Rich loamy indoor mix"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Flowering</span>
+              <img
+                src="https://images.unsplash.com/photo-1527195694714-9b939fac3432?auto=format&fit=crop&w=700&q=80"
+                alt="Peace Lily"
+              />
+            </div>
+            <h3>Peace Lily</h3>
+            <p class="plant-desc">Glossy dark green foliage with graceful white blooms for indirect light.</p>
+            <div class="care-chips">
+              <span class="care-chip">White Blooms</span>
+              <span class="care-chip">Shade Safe</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;449</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Peace Lily"
+                data-price="449"
+                data-img="https://images.unsplash.com/photo-1527195694714-9b939fac3432?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Monstera Deliciosa"
+            data-price="599"
+            data-category="air-purifying low-light"
+            data-light="Bright filtered indoor light"
+            data-water="Once a week"
+            data-soil="Chunky airy bark &amp; peat"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Statement Leaf</span>
+              <img
+                src="https://images.unsplash.com/photo-1749569198407-6872d92d8360?auto=format&fit=crop&w=700&q=80"
+                alt="Monstera Deliciosa"
+              />
+            </div>
+            <h3>Monstera Deliciosa</h3>
+            <p class="plant-desc">Iconic tropical split-leaf beauty that brings bold architectural greenery indoors.</p>
+            <div class="care-chips">
+              <span class="care-chip">Filtered Sun</span>
+              <span class="care-chip">Statement</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;599</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Monstera Deliciosa"
+                data-price="599"
+                data-img="https://images.unsplash.com/photo-1749569198407-6872d92d8360?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Jade Succulent"
+            data-price="299"
+            data-category="succulents"
+            data-light="Bright indirect sunlight"
+            data-water="Every 10 days"
+            data-soil="Gritty porous succulent blend"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Desk Favorite</span>
+              <img
+                src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=80"
+                alt="Potted succulent in white planter"
+              />
+            </div>
+            <h3>Jade Succulent</h3>
+            <p class="plant-desc">Compact glossy succulent potted in a clean minimalist planter for study desks.</p>
+            <div class="care-chips">
+              <span class="care-chip">Compact</span>
+              <span class="care-chip">Low Care</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;299</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Jade Succulent"
+                data-price="299"
+                data-img="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Emerald Houseplant"
+            data-price="499"
+            data-category="air-purifying"
+            data-light="Medium to bright indirect light"
+            data-water="Every 7–9 days"
+            data-soil="Well-draining indoor potting mix"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Air Purifying</span>
+              <img
+                src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=700&q=80"
+                alt="Lush indoor potted plant"
+              />
+            </div>
+            <h3>Emerald Houseplant</h3>
+            <p class="plant-desc">Thick glossy leaves that stay lush year-round in bright living rooms and hallways.</p>
+            <div class="care-chips">
+              <span class="care-chip">Glossy Leaf</span>
+              <span class="care-chip">Indoor</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;499</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Emerald Houseplant"
+                data-price="499"
+                data-img="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="plant-card"
+            data-reveal="fade-up"
+            data-name="Areca Palm"
+            data-price="549"
+            data-category="air-purifying"
+            data-light="Bright filtered indoor sun"
+            data-water="Twice a week in summer"
+            data-soil="Moist peat-rich blend"
+          >
+            <div class="plant-media">
+              <span class="plant-tag">Living Room</span>
+              <img
+                src="https://images.unsplash.com/photo-1609728982974-019157d224ed?auto=format&fit=crop&w=700&q=80"
+                alt="Green Areca Palm plant near bright window"
+              />
+            </div>
+            <h3>Areca Palm</h3>
+            <p class="plant-desc">Feathery arching fronds that bring resort-like freshness to bright living spaces.</p>
+            <div class="care-chips">
+              <span class="care-chip">Pet Safe</span>
+              <span class="care-chip">Breezy Fronds</span>
+            </div>
+            <div class="plant-footer">
+              <span class="price">&#8377;549</span>
+            </div>
+            <div class="plant-actions">
+              <button type="button" class="btn btn-soft info-btn">Care Info</button>
+              <button
+                type="button"
+                class="btn add-btn"
+                data-name="Areca Palm"
+                data-price="549"
+                data-img="https://images.unsplash.com/photo-1609728982974-019157d224ed?auto=format&fit=crop&w=700&q=80"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div id="empty-catalog-msg" class="empty-catalog-msg">
+          <p style="font-size: 18px; font-weight: 600; color: var(--forest); margin-bottom: 8px;">
+            No plants match your current filter or search.
+          </p>
+          <p style="margin-bottom: 16px;">Try clearing your search term or viewing all categories.</p>
+          <button type="button" class="btn" id="reset-filters">Show All Plants</button>
+        </div>
+
+        <!-- Cart Summary Bar -->
+        <div id="cart-box" class="cart-box" data-reveal="fade-up">
+          <div>
+            <h3>Shopping Cart Summary</h3>
+            <p id="cart-items">No plants added yet.</p>
+            <p style="margin-top: 4px;">
+              Total Items: <strong id="cart-items-count">0</strong> &nbsp;|&nbsp;
+              Subtotal: <strong id="cart-total">&#8377;0</strong>
+            </p>
+          </div>
+          <div class="btn-group">
+            <a href="cart.html" class="btn">Review Cart &amp; Order</a>
+            <button type="button" class="btn btn-clear" id="clear-cart">Clear Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick Care Info Modal -->
+  <div class="modal-backdrop" id="plant-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close plant care details">&times;</button>
+      <img src="" alt="" class="modal-img" id="modal-img" />
+      <div class="modal-body">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
+          <h2 id="modal-title">Plant Name</h2>
+          <strong id="modal-price" style="font-size: 20px; color: var(--leaf);">&#8377;0</strong>
+        </div>
+        <p id="modal-desc" style="color: var(--text-muted); margin-top: 8px;"></p>
+
+        <div class="modal-meta">
+          <div class="modal-meta-box">
+            <strong>Sunlight</strong>
+            <span id="modal-light">Indirect</span>
+          </div>
+          <div class="modal-meta-box">
+            <strong>Watering</strong>
+            <span id="modal-water">Weekly</span>
+          </div>
+          <div class="modal-meta-box">
+            <strong>Soil Mix</strong>
+            <span id="modal-soil">Organic</span>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button type="button" class="btn add-btn" id="modal-add-btn" data-name="" data-price="" data-img="">
+            Add Plant to Cart
+          </button>
+          <a href="services.html#care-guide" class="btn btn-soft">Full Care Guide</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>GreenLeaf Nursery</h4>
+          <p>
+            Cultivating healthy indoor plants, breathable organic potting mixes, and beginner-friendly
+            botanical advice since 2020.
+          </p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="plants.html">Our Plants</a>
+          <a href="services.html">Services &amp; Care</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Customer Care</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="services.html#care-guide">Watering Guide</a>
+          <a href="services.html#faq">Plant FAQs</a>
+        </div>
+        <div>
+          <h4>Visit Greenhouse</h4>
+          <p>42 Botanical Lane, Green Park</p>
+          <p style="margin-top: 6px;">Open Daily: 9:00 AM – 7:00 PM</p>
+          <p style="margin-top: 6px;">hello@greenleafnursery.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GreenLeaf Nursery. All rights reserved.</span>
+        <span>Grown with care for indoor spaces.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

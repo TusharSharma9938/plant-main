@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GREEN HAVEN — Bring Nature Closer to Life</title>
+  <meta name="description" content="GREEN HAVEN — A refined botanical sanctuary offering healthy indoor, outdoor, and rare potted plants across India." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Botanical Loading Screen -->
+  <div class="gh-loader" id="gh-loader" aria-hidden="true">
+    <svg class="gh-loader-stem" viewBox="0 0 64 64" fill="none">
+      <path d="M52 10C30 10 14 23 12 48c18-1 37-13 40-38Z" fill="#A5B99B" />
+      <path d="M12 48C22 36 36 24 52 10" stroke="#244C35" stroke-width="2.6" stroke-linecap="round" />
+    </svg>
+    <p class="gh-loader-title">GREEN HAVEN</p>
+    <p class="gh-loader-sub">Bring Nature Closer to Life</p>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Bring Nature Closer to Life &bull; Complimentary Botanical Delivery on Orders Above &#8377;1,499
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="GREEN HAVEN Home">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2" />
+          <path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span class="brand-wordmark">
+          <strong>GREEN HAVEN</strong>
+          <span>The Living Botanical</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="shop.html" class="nav-link">Shop &#9662;</a>
+            <div class="dropdown-menu">
+              <a href="shop.html">All 24 Plants</a>
+              <a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a>
+              <a href="shop.html?category=Succulents">Succulents &amp; Cacti</a>
+              <a href="shop.html?category=Flowering%20Plants">Flowering Plants</a>
+              <a href="shop.html?category=Rare%20Plants">Rare Specimens</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="indoor.html" class="nav-link">Indoor</a></li>
+          <li class="nav-item"><a href="outdoor.html" class="nav-link">Outdoor</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="plant-care.html" class="nav-link">Plant Care &#9662;</a>
+            <div class="dropdown-menu">
+              <a href="plant-care.html">Care Assistant Studio</a>
+              <a href="plant-care.html#guides">Watering &amp; Light Guide</a>
+              <a href="plant-care.html#seasonal">Seasonal Plant Care</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="Search plants">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        </button>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9-9.5C1.5 7.8 4.4 4.5 7.8 4.5c2 0 3.5 1 4.2 2.2.7-1.2 2.2-2.2 4.2-2.2 3.4 0 6.3 3.3 4.8 7-2 5-9 9.5-9 9.5Z" /></svg>
+          <span class="icon-badge js-wishlist-count">0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l1 13H5L6 7Z" /><path d="M9 7a3 3 0 0 1 6 0" /></svg>
+          <span class="icon-badge js-cart-count">0</span>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div data-reveal>
+          <span class="eyebrow">Green Haven Botanical Sanctuary</span>
+          <h1 class="hero-title">A Little More Green. A Lot More Life.</h1>
+          <p class="hero-desc">
+            Step into a serene collection of greenhouse-acclimatized plants, breathable terracotta vessels, and calm botanical guidance crafted for modern Indian homes.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">Explore Collection</a>
+            <a href="about.html" class="btn btn-outline">Discover Our Garden</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>24+</strong><span>Curated Botanical Species</span></div>
+            <div><strong>100%</strong><span>Peat-Free Organic Soil</span></div>
+            <div><strong>7-Day</strong><span>Healthy Arrival Promise</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1617209299414-dbf3acba816a?auto=format&fit=crop&w=1200&q=80"
+              alt="Sunlit botanical living space filled with potted plants"
+              class="hero-img js-hero-parallax"
+            />
+          </div>
+          <div class="hero-floating-card">
+            <span>Signature Experience</span>
+            <strong>Living Botanicals &bull; Grown Slow</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plant of the Day -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="potd-card" id="plant-of-the-day" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- Featured Collections (Botanical Discovery) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Botanical Discovery</span>
+            <h2>Featured Plant Collections</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">Browse All 8 Categories &rarr;</a>
+        </div>
+
+        <div class="category-grid">
+          <a href="indoor.html" class="category-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1487700160041-babef9c3cb55?auto=format&fit=crop&w=800&q=80" alt="Indoor Plants" loading="lazy" />
+            <div class="category-overlay">
+              <h3>Indoor Sanctuaries</h3>
+              <span>Low-light &amp; sunlit foliage</span>
+            </div>
+          </a>
+          <a href="outdoor.html" class="category-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1776151243215-85b7aa0f6d47?auto=format&fit=crop&w=800&q=80" alt="Outdoor Garden Plants" loading="lazy" />
+            <div class="category-overlay">
+              <h3>Outdoor &amp; Terrace</h3>
+              <span>Blooms, climbers &amp; shrubs</span>
+            </div>
+          </a>
+          <a href="shop.html?category=Air%20Purifying%20Plants" class="category-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1599719840151-53fc447e7143?auto=format&fit=crop&w=800&q=80" alt="Air Purifying Plants" loading="lazy" />
+            <div class="category-overlay">
+              <h3>Air Purifying</h3>
+              <span>Fresh oxygen companions</span>
+            </div>
+          </a>
+          <a href="shop.html?category=Rare%20Plants" class="category-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1612189209836-a506ffba6ff4?auto=format&fit=crop&w=800&q=80" alt="Rare Botanical Specimens" loading="lazy" />
+            <div class="category-overlay">
+              <h3>Rare Specimens</h3>
+              <span>Architectural statement leaves</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestselling Plants -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Most Loved</span>
+            <h2>Bestselling Plants</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">Shop Full Catalog &rarr;</a>
+        </div>
+        <div class="product-grid" id="home-bestsellers"></div>
+      </div>
+    </section>
+
+    <!-- Indoor Plant Collection Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Curated Interiors</span>
+            <h2>Indoor Plant Collection</h2>
+          </div>
+          <a href="indoor.html" class="link-arrow">Explore Indoor Plants &rarr;</a>
+        </div>
+        <div class="product-grid" id="home-indoor-preview"></div>
+      </div>
+    </section>
+
+    <!-- Outdoor Plant Collection Preview -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Terrace &amp; Veranda</span>
+            <h2>Outdoor Plant Collection</h2>
+          </div>
+          <a href="outdoor.html" class="link-arrow">Explore Outdoor Plants &rarr;</a>
+        </div>
+        <div class="product-grid" id="home-outdoor-preview"></div>
+      </div>
+    </section>
+
+    <!-- Why Choose Green Haven -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow">The Green Haven Standard</span>
+          <h2>Why Choose Green Haven</h2>
+          <p class="section-lead">Thoughtfully cultivated plants nurtured in quiet sunlit greenhouses, delivered with reverence for living soil.</p>
+        </div>
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <div class="value-icon">&#127807;</div>
+            <h3>Acclimatized Roots</h3>
+            <p>Each specimen spends weeks adjusting to indoor light levels before leaving our greenhouse.</p>
+          </article>
+          <article class="value-card" data-reveal>
+            <div class="value-icon">&#9728;</div>
+            <h3>Living Organic Soil</h3>
+            <p>Zero chemical shortcuts—crafted with aged compost, coco coir, and natural neem nutrition.</p>
+          </article>
+          <article class="value-card" data-reveal>
+            <div class="value-icon">&#128230;</div>
+            <h3>Plastic-Free Cushioning</h3>
+            <p>Breathable kraft sleeves and biodegradable supports protect delicate stems during transit.</p>
+          </article>
+          <article class="value-card" data-reveal>
+            <div class="value-icon">&#128214;</div>
+            <h3>Lifetime Care Studio</h3>
+            <p>Interactive seasonal guidance and personalised assistance whenever a new leaf unfurls.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Botanical Lifestyle Gallery -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Living Spaces</span>
+            <h2>Botanical Lifestyle Gallery</h2>
+          </div>
+          <p class="section-lead">Quiet corners, dappled morning light, and timeless foliage styled across real homes.</p>
+        </div>
+        <div class="gallery-grid" data-reveal>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1641816482139-c04a5fe29b90?auto=format&fit=crop&w=1000&q=80" alt="Green Haven glasshouse" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1487700160041-babef9c3cb55?auto=format&fit=crop&w=900&q=80" alt="Botanical corner styling" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1775681150283-04970adf1b98?auto=format&fit=crop&w=900&q=80" alt="Sunlit nursery benches" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plant-Care Introduction -->
+    <section class="section">
+      <div class="container split-grid">
+        <div class="split-media" data-reveal>
+          <img src="https://images.unsplash.com/photo-1775681150189-0c76d017d869?auto=format&fit=crop&w=1000&q=80" alt="Botanical plant care studio seedlings" loading="lazy" />
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">Plant Care Studio</span>
+          <h2 style="font-size:clamp(2rem,3.4vw,2.75rem);margin-bottom:1rem;">Learn the Quiet Rhythm of Water, Light &amp; Soil</h2>
+          <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+            Great plant care isn't complicated—it's observational. Visit our interactive Plant Care Studio to match your room's light level with tailored watering rhythms and seasonal guidance.
+          </p>
+          <a href="plant-care.html" class="btn btn-primary">Open Care Studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow">Kind Words</span>
+          <h2>Stories From Fellow Plant Keepers</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <span style="color:var(--forest);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <blockquote>"Opening the kraft parcel felt like stepping into a quiet conservatory. My Monstera unfurled a new leaf within two weeks."</blockquote>
+            </div>
+            <strong>Kavya Menon &bull; Bengaluru</strong>
+          </article>
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <span style="color:var(--forest);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <blockquote>"The Plant Care Studio helped me finally understand watering intervals for my apartment's filtered north light."</blockquote>
+            </div>
+            <strong>Siddharth Rao &bull; Mumbai</strong>
+          </article>
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <span style="color:var(--forest);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <blockquote>"Clean roots, healthy terracotta proportions, and genuine guidance. Green Haven feels worlds apart from ordinary nurseries."</blockquote>
+            </div>
+            <strong>Nandini Iyer &bull; Chennai</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box" data-reveal>
+          <span class="eyebrow">Botanical Dispatch</span>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.5rem);">Seasonal Notes From the Greenhouse</h2>
+          <p style="color:var(--text-muted);margin-top:0.6rem;">Receive gentle care reminders, monsoon repotting tips, and rare arrivals.</p>
+          <form class="newsletter-form js-newsletter-form">
+            <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="js-newsletter-msg" style="font-size:0.86rem;min-height:1.2em;"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand-logo" style="margin-bottom:0.85rem;">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none"><path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2"/><path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="brand-wordmark"><strong>GREEN HAVEN</strong><span>Bring Nature Closer to Life</span></span>
+        </a>
+        <p>A curated botanical sanctuary dedicated to slow-grown indoor foliage, terrace bloomers, and mindful plant stewardship.</p>
+        <div class="social-row">
+          <a href="contact.html" class="icon-btn" aria-label="Instagram">IG</a>
+          <a href="contact.html" class="icon-btn" aria-label="Pinterest">PI</a>
+          <a href="contact.html" class="icon-btn" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All Plants</a></li>
+          <li><a href="indoor.html">Indoor Plants</a></li>
+          <li><a href="outdoor.html">Outdoor Plants</a></li>
+          <li><a href="plant-care.html">Plant Care Studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a></li>
+          <li><a href="shop.html?category=Succulents">Succulents</a></li>
+          <li><a href="shop.html?category=Flowering%20Plants">Flowering Plants</a></li>
+          <li><a href="shop.html?category=Hanging%20Plants">Hanging Plants</a></li>
+          <li><a href="shop.html?category=Rare%20Plants">Rare Specimens</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="wishlist.html">Saved Wishlist</a></li>
+          <li><a href="cart.html">Shopping Bag</a></li>
+          <li><a href="contact.html">Contact &amp; FAQ</a></li>
+          <li><p style="margin-top:0.4rem;">hello@greenhaven.in<br />+91 98450 67890</p></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Journal</h4>
+        <p>Join our seasonal botanical letter.</p>
+        <form class="footer-newsletter js-newsletter-form">
+          <input type="email" placeholder="Your email" aria-label="Footer newsletter email" required />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+        <p class="js-newsletter-msg" style="font-size:0.78rem;margin-top:0.4rem;"></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GREEN HAVEN. Bring Nature Closer to Life.</p>
+      <p>42 Botanical Conservatory Road, Indiranagar, Bengaluru</p>
+    </div>
+  </footer>
+
+  <!-- Global Search Overlay -->
+  <div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search plants">
+      <div class="search-input-row">
+        <input type="search" id="global-search-input" placeholder="Search Monstera, Snake Plant, Lavender..." />
+        <button type="button" class="btn btn-soft btn-sm" id="search-close-btn">Close</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quick-view-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Quick view plant">
+      <button type="button" class="modal-close" id="quick-view-close" aria-label="Close quick view">&times;</button>
+      <div id="quick-view-body" style="display:contents;"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

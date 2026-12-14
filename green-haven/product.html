@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Profile — GREEN HAVEN</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement-bar">Bring Nature Closer to Life &bull; Hand-Inspected Before Dispatch</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><svg class="brand-mark" viewBox="0 0 32 32" fill="none"><path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2"/><path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="brand-wordmark"><strong>GREEN HAVEN</strong><span>The Living Botanical</span></span></a>
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown"><a href="shop.html" class="nav-link">Shop &#9662;</a><div class="dropdown-menu"><a href="shop.html">All 24 Plants</a><a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a><a href="shop.html?category=Succulents">Succulents</a><a href="shop.html?category=Rare%20Plants">Rare Specimens</a></div></li>
+          <li class="nav-item"><a href="indoor.html" class="nav-link">Indoor</a></li>
+          <li class="nav-item"><a href="outdoor.html" class="nav-link">Outdoor</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9-9.5C1.5 7.8 4.4 4.5 7.8 4.5c2 0 3.5 1 4.2 2.2.7-1.2 2.2-2.2 4.2-2.2 3.4 0 6.3 3.3 4.8 7-2 5-9 9.5-9 9.5Z"/></svg><span class="icon-badge js-wishlist-count">0</span></a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Bag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="icon-badge js-cart-count">0</span></a>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <p style="margin-bottom:2rem;"><a href="shop.html" class="link-arrow">&larr; Back to All Plants</a></p>
+        <div class="product-detail-grid" id="product-detail-root"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Pair With</span>
+            <h2>Related Botanical Companions</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">View Full Shop &rarr;</a>
+        </div>
+        <div class="product-grid" id="related-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col"><a href="index.html" class="brand-logo" style="margin-bottom:0.85rem;"><svg class="brand-mark" viewBox="0 0 32 32" fill="none"><path d="M26 5C14 5 7 12 6 25c10 0 19-7 20-20Z" stroke="currentColor" stroke-width="2" fill="#E6EDE2"/><path d="M6 25c5-6 11-12 19-19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="brand-wordmark"><strong>GREEN HAVEN</strong><span>Bring Nature Closer to Life</span></span></a><p>Every specimen ships with clear light and watering specifications.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="indoor.html">Indoor</a></li><li><a href="outdoor.html">Outdoor</a></li></ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul><li><a href="shop.html?category=Air%20Purifying%20Plants">Air Purifying</a></li><li><a href="shop.html?category=Succulents">Succulents</a></li><li><a href="shop.html?category=Rare%20Plants">Rare</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="plant-care.html">Care Studio</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">Bag</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Journal</h4><form class="footer-newsletter js-newsletter-form"><input type="email" placeholder="Your email" required /><button type="submit" class="btn btn-primary btn-sm">Join</button></form><p class="js-newsletter-msg" style="font-size:0.78rem;margin-top:0.4rem;"></p></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 GREEN HAVEN.</p><p>Bring Nature Closer to Life.</p></div>
+  </footer>
+
+  <div class="search-overlay" id="search-overlay" hidden><div class="search-panel"><div class="search-input-row"><input type="search" id="global-search-input" placeholder="Search plants..." /><button type="button" class="btn btn-soft btn-sm" id="search-close-btn">Close</button></div><div class="search-results" id="global-search-results"></div></div></div>
+  <div class="modal-backdrop" id="quick-view-modal" hidden><div class="modal-card"><button type="button" class="modal-close" id="quick-view-close">&times;</button><div id="quick-view-body" style="display:contents;"></div></div></div>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/transitions.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
